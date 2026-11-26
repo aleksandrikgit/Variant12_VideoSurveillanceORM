@@ -1,0 +1,24 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "default",
+      "displayName": "Windows x64 (MSYS2 UCRT64 + vcpkg)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+  "CMAKE_BUILD_TYPE": "Debug",
+  "CMAKE_C_COMPILER": "C:/msys/ucrt64/bin/gcc.exe",
+  "CMAKE_CXX_COMPILER": "C:/msys/ucrt64/bin/g++.exe",
+  "VCPKG_TARGET_TRIPLET": "x64-mingw-dynamic",
+  "CMAKE_TOOLCHAIN_FILE": "C:/vcpkg/scripts/buildsystems/vcpkg.cmake"
+}
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "default",
+      "configurePreset": "default"
+    }
+  ]
+}
